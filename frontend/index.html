@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AI Forest Intelligence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<link rel="stylesheet" href="https://unpkg.com/leaflet-draw/dist/leaflet.draw.css"/>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-draw/dist/leaflet.draw.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>🌳 AI Forest</h2>
+    <button onclick="loadData()">Load Trees</button>
+    <button onclick="toggleHeat()">Toggle Heatmap</button>
+    <button onclick="clearSelection()">Clear Selection</button>
+</div>
+
+<div class="main">
+
+    <div class="stats">
+        <div class="card total">Total <span id="total">0</span></div>
+        <div class="card low">Low <span id="low">0</span></div>
+        <div class="card medium">Medium <span id="medium">0</span></div>
+        <div class="card high">High <span id="high">0</span></div>
+    </div>
+
+    <div id="map"></div>
+
+    <canvas id="chart"></canvas>
+
+</div>
+
+<div id="alertBox"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

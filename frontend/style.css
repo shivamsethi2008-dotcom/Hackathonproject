@@ -1,0 +1,78 @@
+body {
+    margin:0;
+    display:flex;
+    font-family:Segoe UI;
+    background:#0f172a;
+    color:white;
+}
+
+.sidebar {
+    width:220px;
+    background:#1e293b;
+    padding:20px;
+}
+
+.sidebar h2 {
+    text-align:center;
+}
+
+.sidebar button {
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:none;
+    border-radius:6px;
+    background:#334155;
+    color:white;
+    cursor:pointer;
+}
+
+.sidebar button:hover {
+    background:#475569;
+}
+
+.main {
+    flex:1;
+    padding:15px;
+}
+
+.stats {
+    display:flex;
+    gap:15px;
+    margin-bottom:15px;
+}
+
+.card {
+    flex:1;
+    padding:15px;
+    border-radius:8px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.total { background:#334155; }
+.low { background:#16a34a; }
+.medium { background:#f59e0b; }
+.high { background:#dc2626; }
+
+#map {
+    height:400px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+canvas {
+    background:white;
+    border-radius:8px;
+    padding:10px;
+}
+
+#alertBox {
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:red;
+    padding:15px;
+    border-radius:8px;
+    display:none;
+}
